@@ -1,0 +1,422 @@
+id,reported_at,category,group,location,lat,lon,severity,status,description,resolved_at
+9B01479E,2026-10-01 08:01:00,Accident,Safety,Main Gate,12.932801799535094,77.60665622226793,Low,Resolved,Accident reported near Main Gate,2026-10-04 14:06:55.855475841
+AA353F44,2026-10-01 08:20:00,Lift / Elevator Fault,Facility,Food Court,12.934050695071008,77.60547122394613,Low,Resolved,Lift / Elevator Fault reported near Food Court,2026-10-03 03:14:49.920438278
+E5042A2D,2026-10-01 09:00:00,Medical Emergency,Safety,Central Block,12.93535919017613,77.60719495192211,Medium,Resolved,Medical Emergency reported near Central Block,2026-10-01 15:55:19.722861498
+9F6BBE4D,2026-10-01 14:33:00,Broken Light,Facility,Hostel Road,12.933512423324496,77.60808087634184,Medium,Resolved,Broken Light reported near Hostel Road,2026-10-02 14:54:52.994855625
+2B58F3ED,2026-10-01 16:09:00,Water Leakage,Facility,Parking Lot,12.932445567834106,77.60547497200743,Medium,Resolved,Water Leakage reported near Parking Lot,2026-10-01 21:58:23.746946923
+A116BBB0,2026-10-01 16:45:00,Water Leakage,Facility,Hostel Road,12.933292613701397,77.60807622748906,Medium,Resolved,Water Leakage reported near Hostel Road,2026-10-02 18:46:55.137701043
+15F17C40,2026-10-01 17:42:00,Accident,Safety,Main Gate,12.933003062548908,77.60650243687115,Critical,Resolved,Accident reported near Main Gate,2026-10-04 02:30:01.691863739
+B0C76C67,2026-10-01 21:11:00,Theft,Safety,Parking Lot,12.932449803553428,77.6052894960705,High,Resolved,Theft reported near Parking Lot,2026-10-02 04:28:19.751118717
+A75A98A6,2026-10-01 21:24:00,Broken Light,Facility,Block 2,12.935963098792968,77.60550953722769,High,Resolved,Broken Light reported near Block 2,2026-10-02 04:36:32.050751697
+7BA4253A,2026-10-01 23:04:00,Unsafe Area,Safety,Sports Ground,12.936545806991639,77.60480871666792,Low,Resolved,Unsafe Area reported near Sports Ground,2026-10-02 11:41:21.659290264
+18E45C5B,2026-10-02 15:02:00,Broken Furniture,Facility,Auditorium,12.936170050774683,77.60666772690664,Medium,Resolved,Broken Furniture reported near Auditorium,2026-10-03 16:20:33.423175274
+504BC168,2026-10-02 15:30:00,Lift / Elevator Fault,Facility,Main Block,12.93455492078962,77.605972681748,Low,Resolved,Lift / Elevator Fault reported near Main Block,2026-10-03 13:45:18.684984462
+2A359212,2026-10-02 16:53:00,Theft,Safety,Library,12.935198457386155,77.60506920089631,High,Reported,Theft reported near Library,
+E8FA989C,2026-10-02 18:38:00,Unsafe Area,Safety,Sports Ground,12.936445795058317,77.60473679889881,Low,Resolved,Unsafe Area reported near Sports Ground,2026-10-03 09:54:00.934756803
+3FA62711,2026-10-02 18:46:00,Accident,Safety,Block 3,12.933669094199495,77.60752936727926,Low,Resolved,Accident reported near Block 3,2026-10-05 21:18:14.415425495
+97A29E54,2026-10-02 19:18:00,Broken Light,Facility,Back Gate Path,12.936762950807223,77.60796042497802,Medium,Resolved,Broken Light reported near Back Gate Path,2026-10-03 04:54:46.777133627
+D147A834,2026-10-03 15:00:00,Broken Furniture,Facility,Main Gate,12.932694620818195,77.60638872280286,Low,Resolved,Broken Furniture reported near Main Gate,2026-10-04 00:18:48.386367546
+4067C8D3,2026-10-03 15:01:00,Accident,Safety,Auditorium,12.936189739651518,77.6070737586586,High,Resolved,Accident reported near Auditorium,2026-10-03 20:36:00.689908950
+E7FD6F14,2026-10-03 18:50:00,Broken Light,Facility,Auditorium,12.936088878275205,77.60686059190166,High,Resolved,Broken Light reported near Auditorium,2026-10-04 00:39:09.965504729
+5AA39FDC,2026-10-03 22:30:00,Harassment,Safety,Library,12.935117127422794,77.60526564599229,Critical,Resolved,Harassment reported near Library,2026-10-04 02:33:11.575131574
+FE89738C,2026-10-04 09:04:00,Medical Emergency,Safety,Back Gate Path,12.937045602298419,77.60810005186732,High,Resolved,Medical Emergency reported near Back Gate Path,2026-10-04 10:57:01.980547030
+99B93031,2026-10-04 12:19:00,Accident,Safety,Main Gate,12.933381453941296,77.60673229495328,Low,Resolved,Accident reported near Main Gate,2026-10-08 10:05:23.667300692
+6002FCE3,2026-10-04 12:56:00,Water Leakage,Facility,Food Court,12.93425044245928,77.60561344784097,Low,Resolved,Water Leakage reported near Food Court,2026-10-04 20:39:19.569557726
+261E7A19,2026-10-04 14:03:00,Medical Emergency,Safety,Auditorium,12.936330113477542,77.60673876905379,Critical,Resolved,Medical Emergency reported near Auditorium,2026-10-07 08:58:59.989994409
+58213904,2026-10-04 14:11:00,Broken Furniture,Facility,Library,12.935092768690511,77.6051371866279,Medium,Resolved,Broken Furniture reported near Library,2026-10-05 05:10:42.040617736
+5B53C3FD,2026-10-04 15:25:00,Medical Emergency,Safety,Block 2,12.935892214465175,77.60568433581818,Critical,Resolved,Medical Emergency reported near Block 2,2026-10-05 00:43:22.578363462
+357ED17D,2026-10-04 15:28:00,Harassment,Safety,Main Gate,12.932666759619744,77.60625011636968,Critical,Resolved,Harassment reported near Main Gate,2026-10-05 07:39:15.848506583
+FF6C5FBD,2026-10-04 16:42:00,Broken Furniture,Facility,Sports Ground,12.936455297894296,77.60487658176731,Medium,Resolved,Broken Furniture reported near Sports Ground,2026-10-05 00:46:35.557222459
+BCF67691,2026-10-05 12:55:00,Water Leakage,Facility,Main Block,12.934531516402153,77.60601610523148,Medium,Resolved,Water Leakage reported near Main Block,2026-10-05 22:55:15.529194911
+D0734F88,2026-10-05 15:19:00,Broken Furniture,Facility,Hostel Road,12.93315021523331,77.60791593942936,Medium,Resolved,Broken Furniture reported near Hostel Road,2026-10-05 22:07:51.728981584
+D11FECC3,2026-10-05 15:45:00,Medical Emergency,Safety,Auditorium,12.936296784108144,77.60686012318772,Low,Resolved,Medical Emergency reported near Auditorium,2026-10-07 17:47:48.792057341
+4ECECD86,2026-10-05 17:54:00,Water Leakage,Facility,Library,12.935220250557236,77.60528266459889,Low,Resolved,Water Leakage reported near Library,2026-10-06 00:16:53.335498162
+BC517073,2026-10-05 19:21:00,Unsafe Area,Safety,Back Gate Path,12.93738860486422,77.60783312932784,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-10-06 01:10:56.248600644
+3F0B5440,2026-10-05 20:04:00,Theft,Safety,Food Court,12.93383254952978,77.60596963815836,Medium,Resolved,Theft reported near Food Court,2026-10-06 17:29:03.961447649
+1FE54A9D,2026-10-06 13:40:00,Broken Furniture,Facility,Parking Lot,12.93272262954211,77.60515047815974,Medium,Resolved,Broken Furniture reported near Parking Lot,2026-10-07 18:17:27.573695347
+6954AFE7,2026-10-06 17:55:00,Broken Furniture,Facility,Block 3,12.933830173933158,77.60776209019095,Low,Resolved,Broken Furniture reported near Block 3,2026-10-07 05:16:32.909270115
+1A0ADA8F,2026-10-06 18:16:00,Harassment,Safety,Food Court,12.93418170580023,77.60551075437566,Medium,Reported,Harassment reported near Food Court,
+8C2B6E7D,2026-10-06 20:15:00,Theft,Safety,Library,12.934891882085386,77.60485322005965,Low,Resolved,Theft reported near Library,2026-10-07 06:05:57.628555573
+91528AF1,2026-10-06 23:19:00,Harassment,Safety,Sports Ground,12.9363392584396,77.60511399955689,Medium,Resolved,Harassment reported near Sports Ground,2026-10-07 09:30:13.464468605
+CABBFE38,2026-10-06 23:29:00,Broken Light,Facility,Hostel Road,12.93295859888458,77.60812874696177,Medium,Resolved,Broken Light reported near Hostel Road,2026-10-07 18:06:07.289222366
+AA843C9A,2026-10-07 07:11:00,Accident,Safety,Sports Ground,12.93678752679949,77.60496586647953,Medium,Reported,Accident reported near Sports Ground,
+CB8E2EFB,2026-10-07 10:07:00,Water Leakage,Facility,Sports Ground,12.936536874273049,77.60449534862798,High,Resolved,Water Leakage reported near Sports Ground,2026-10-08 17:35:23.433939427
+0180A473,2026-10-07 11:39:00,Water Leakage,Facility,Block 2,12.936221166895562,77.60548258581707,High,Resolved,Water Leakage reported near Block 2,2026-10-07 16:51:50.933208107
+0122E835,2026-10-07 13:17:00,Medical Emergency,Safety,Hostel Road,12.93335628687054,77.60827799780127,Medium,Resolved,Medical Emergency reported near Hostel Road,2026-10-07 22:03:24.338193718
+0871FB52,2026-10-07 14:11:00,Water Leakage,Facility,Back Gate Path,12.937208460440875,77.60812663830275,Low,Resolved,Water Leakage reported near Back Gate Path,2026-10-08 03:46:51.378341143
+B8550758,2026-10-07 14:45:00,Unsafe Area,Safety,Auditorium,12.936317422019794,77.60679606337462,Low,Resolved,Unsafe Area reported near Auditorium,2026-10-08 01:52:15.947480198
+A80A18ED,2026-10-07 15:24:00,Unsafe Area,Safety,Parking Lot,12.932474181777156,77.60489850479759,Low,Resolved,Unsafe Area reported near Parking Lot,2026-10-07 22:33:11.669382613
+A3FEEB05,2026-10-07 17:31:00,Broken Furniture,Facility,Parking Lot,12.932811771497644,77.60542249197543,Low,Resolved,Broken Furniture reported near Parking Lot,2026-10-08 07:35:09.192698488
+4D4E0627,2026-10-07 19:36:00,Broken Light,Facility,Back Gate Path,12.93707656450257,77.60797123153712,Low,Resolved,Broken Light reported near Back Gate Path,2026-10-08 02:04:16.995449682
+F3F732B0,2026-10-07 19:56:00,Broken Light,Facility,Main Block,12.93481337269268,77.60654514585772,Medium,In Progress,Broken Light reported near Main Block,
+E889FF53,2026-10-07 21:02:00,Harassment,Safety,Parking Lot,12.932396690603657,77.6053682970199,High,Resolved,Harassment reported near Parking Lot,2026-10-08 01:27:47.609377199
+DEF5B2F9,2026-10-07 21:15:00,Unsafe Area,Safety,Parking Lot,12.932462064928787,77.60528830321664,Medium,Reported,Unsafe Area reported near Parking Lot,
+475E65F8,2026-10-07 22:11:00,Broken Light,Facility,Central Block,12.934834229921725,77.6075661080626,Low,Resolved,Broken Light reported near Central Block,2026-10-08 19:07:59.176373624
+E34B496C,2026-10-07 23:51:00,Broken Light,Facility,Block 3,12.933849943561857,77.60752234434476,Low,Resolved,Broken Light reported near Block 3,2026-10-08 12:22:27.267547159
+B9F208E7,2026-10-08 08:43:00,Accident,Safety,Food Court,12.934243269605448,77.60536066511631,Medium,Resolved,Accident reported near Food Court,2026-10-11 05:04:00.955320039
+FD7BA0AC,2026-10-08 11:31:00,Accident,Safety,Sports Ground,12.936764943425866,77.60486011459702,Critical,In Progress,Accident reported near Sports Ground,
+71B9E3A8,2026-10-08 14:04:00,Broken Furniture,Facility,Auditorium,12.935826155606843,77.606833360672,Medium,Resolved,Broken Furniture reported near Auditorium,2026-10-09 07:50:23.921089756
+56C90EAB,2026-10-08 14:50:00,Water Leakage,Facility,Sports Ground,12.93670979503779,77.60500049196999,Low,Resolved,Water Leakage reported near Sports Ground,2026-10-08 21:09:57.841016335
+A8935552,2026-10-08 19:23:00,Harassment,Safety,Back Gate Path,12.936815924504835,77.6079614905049,Critical,Resolved,Harassment reported near Back Gate Path,2026-10-09 02:36:19.152579868
+E1E6C1A8,2026-10-08 22:04:00,Broken Light,Facility,Hostel Road,12.933203404467129,77.6080887556947,Low,Resolved,Broken Light reported near Hostel Road,2026-10-09 16:05:42.261955126
+EF7D7491,2026-10-09 08:12:00,Medical Emergency,Safety,Block 3,12.933513919615619,77.60762083311243,Medium,Resolved,Medical Emergency reported near Block 3,2026-10-09 14:07:43.950896935
+0526AF59,2026-10-09 09:33:00,Water Leakage,Facility,Parking Lot,12.932432849184904,77.60535640935235,Medium,Resolved,Water Leakage reported near Parking Lot,2026-10-09 11:21:10.406240237
+2CFA991C,2026-10-09 10:22:00,Lift / Elevator Fault,Facility,Parking Lot,12.932417847259671,77.60505975237824,Low,Resolved,Lift / Elevator Fault reported near Parking Lot,2026-10-09 17:55:32.739613414
+255B8B71,2026-10-09 12:53:00,Accident,Safety,Main Gate,12.933359821559561,77.60651138014211,Low,Resolved,Accident reported near Main Gate,2026-10-15 14:57:51.038608924
+B01F458B,2026-10-09 19:19:00,Broken Light,Facility,Back Gate Path,12.936790574589168,77.60808046332885,High,Resolved,Broken Light reported near Back Gate Path,2026-10-10 11:55:44.465243772
+4AD7D474,2026-10-09 19:27:00,Theft,Safety,Library,12.935128372792212,77.60510863986349,Medium,Resolved,Theft reported near Library,2026-10-10 01:45:21.793671250
+14BDF2C6,2026-10-09 19:36:00,Theft,Safety,Block 2,12.935791269829828,77.60572039561748,Medium,Resolved,Theft reported near Block 2,2026-10-09 21:41:32.312110649
+C8BB19B6,2026-10-09 19:59:00,Unsafe Area,Safety,Hostel Road,12.93306819897985,77.60814230455098,High,Resolved,Unsafe Area reported near Hostel Road,2026-10-10 12:49:13.989284217
+40ABE4D9,2026-10-09 20:36:00,Theft,Safety,Library,12.935094671769017,77.6049238378629,High,Reported,Theft reported near Library,
+5F843BCF,2026-10-10 14:59:00,Broken Furniture,Facility,Back Gate Path,12.936966320028068,77.60783873331793,Medium,Resolved,Broken Furniture reported near Back Gate Path,2026-10-11 10:10:26.608624114
+E7E2F687,2026-10-10 18:29:00,Broken Light,Facility,Back Gate Path,12.936914675144836,77.6079887037251,Medium,Resolved,Broken Light reported near Back Gate Path,2026-10-11 07:17:40.444635908
+CEF36E64,2026-10-10 18:44:00,Theft,Safety,Food Court,12.93400851996813,77.60584635656383,Medium,Resolved,Theft reported near Food Court,2026-10-11 11:57:02.785555079
+07A74238,2026-10-10 20:35:00,Theft,Safety,Parking Lot,12.932288036150895,77.60515885658671,Low,Resolved,Theft reported near Parking Lot,2026-10-11 14:47:04.966716055
+E7631D68,2026-10-10 23:14:00,Theft,Safety,Parking Lot,12.932739685740913,77.6051347896775,High,Reported,Theft reported near Parking Lot,
+BCF0D23C,2026-10-11 09:02:00,Water Leakage,Facility,Auditorium,12.936276252975228,77.60707912909096,Low,Resolved,Water Leakage reported near Auditorium,2026-10-11 17:02:40.773667660
+D2A986D4,2026-10-11 12:21:00,Broken Furniture,Facility,Parking Lot,12.932501076141317,77.60512885027109,Low,Reported,Broken Furniture reported near Parking Lot,
+BEF34050,2026-10-11 14:38:00,Water Leakage,Facility,Central Block,12.935042798605181,77.60722714899438,High,Resolved,Water Leakage reported near Central Block,2026-10-12 11:46:51.026917084
+D25F7490,2026-10-11 15:25:00,Water Leakage,Facility,Food Court,12.934072264236821,77.60567386589138,High,Resolved,Water Leakage reported near Food Court,2026-10-11 19:17:44.609542789
+2677D826,2026-10-11 15:36:00,Accident,Safety,Main Gate,12.932461498880969,77.60668017746195,High,Resolved,Accident reported near Main Gate,2026-10-12 20:02:29.458310905
+ED9B4B76,2026-10-11 16:26:00,Water Leakage,Facility,Sports Ground,12.93664511092087,77.60493078379551,Medium,Resolved,Water Leakage reported near Sports Ground,2026-10-12 09:49:17.840442248
+9D094440,2026-10-11 18:08:00,Broken Light,Facility,Block 2,12.935816503370685,77.60548325550388,High,Resolved,Broken Light reported near Block 2,2026-10-12 01:59:19.681728024
+390D9D32,2026-10-11 21:34:00,Broken Light,Facility,Back Gate Path,12.937029483621036,77.60771902478949,Medium,Resolved,Broken Light reported near Back Gate Path,2026-10-12 03:44:17.212173717
+7DC93EBB,2026-10-12 12:48:00,Unsafe Area,Safety,Central Block,12.935302379966986,77.60761612322257,Low,Resolved,Unsafe Area reported near Central Block,2026-10-13 01:18:20.600635392
+2D163F19,2026-10-12 13:00:00,Accident,Safety,Main Gate,12.932691420796381,77.60649548743285,Medium,Resolved,Accident reported near Main Gate,2026-10-14 00:56:31.695955808
+1720EA57,2026-10-12 13:28:00,Accident,Safety,Block 2,12.935966196028872,77.6057698661207,Medium,Resolved,Accident reported near Block 2,2026-10-15 14:34:40.834419003
+7AF3FCD3,2026-10-12 14:06:00,Lift / Elevator Fault,Facility,Hostel Road,12.9332616455888,77.60782813580242,Medium,Resolved,Lift / Elevator Fault reported near Hostel Road,2026-10-13 02:58:51.610537123
+10AF308C,2026-10-12 14:25:00,Unsafe Area,Safety,Auditorium,12.936402894449566,77.60666092734165,Medium,Resolved,Unsafe Area reported near Auditorium,2026-10-14 13:46:12.104016926
+D011AC9B,2026-10-12 15:50:00,Broken Furniture,Facility,Back Gate Path,12.936797115460415,77.60807225475675,Medium,Resolved,Broken Furniture reported near Back Gate Path,2026-10-12 18:27:42.967116682
+88DCBDC5,2026-10-12 16:06:00,Lift / Elevator Fault,Facility,Main Block,12.934349397270756,77.60619627958165,Low,Resolved,Lift / Elevator Fault reported near Main Block,2026-10-13 23:17:55.335124183
+43E42E67,2026-10-12 19:11:00,Broken Light,Facility,Back Gate Path,12.937275214599623,77.60780005537265,Medium,Resolved,Broken Light reported near Back Gate Path,2026-10-13 10:34:45.112636650
+EBE7604A,2026-10-12 19:21:00,Theft,Safety,Sports Ground,12.937086626915272,77.60491756351875,Medium,Resolved,Theft reported near Sports Ground,2026-10-13 09:51:24.458222856
+3A591FFB,2026-10-12 19:28:00,Unsafe Area,Safety,Main Block,12.934622981173241,77.60626904297828,High,Resolved,Unsafe Area reported near Main Block,2026-10-13 04:55:12.197921557
+EA1B5D44,2026-10-12 19:46:00,Broken Light,Facility,Parking Lot,12.93254701635034,77.60492645080997,Low,Resolved,Broken Light reported near Parking Lot,2026-10-13 01:52:37.560337596
+A0D03807,2026-10-13 11:02:00,Medical Emergency,Safety,Auditorium,12.936155377515524,77.60677230379716,Critical,Resolved,Medical Emergency reported near Auditorium,2026-10-14 07:09:42.056855276
+C0D699B6,2026-10-13 12:11:00,Broken Furniture,Facility,Main Gate,12.932928951570933,77.60644505385069,Low,Resolved,Broken Furniture reported near Main Gate,2026-10-13 23:00:54.970289777
+985E3A95,2026-10-13 13:19:00,Broken Furniture,Facility,Sports Ground,12.936941273978622,77.60495705484986,Low,Resolved,Broken Furniture reported near Sports Ground,2026-10-13 22:29:11.124303094
+1EBFEB93,2026-10-13 13:40:00,Unsafe Area,Safety,Hostel Road,12.932833264367506,77.60832290106691,Medium,Resolved,Unsafe Area reported near Hostel Road,2026-10-13 20:03:43.412436447
+0FF16BCF,2026-10-13 17:35:00,Broken Light,Facility,Main Block,12.934600631467264,77.60618300788494,High,Resolved,Broken Light reported near Main Block,2026-10-14 11:11:07.163623218
+75BEBFCC,2026-10-13 20:01:00,Unsafe Area,Safety,Back Gate Path,12.936955633005166,77.60762031222306,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-10-14 09:59:14.797863860
+222B4F1A,2026-10-14 11:47:00,Lift / Elevator Fault,Facility,Block 3,12.933567913145486,77.6077110665203,Low,Resolved,Lift / Elevator Fault reported near Block 3,2026-10-15 08:17:26.518478888
+A3C92DAA,2026-10-14 14:17:00,Broken Light,Facility,Back Gate Path,12.93704151828654,77.6079375610202,Medium,Resolved,Broken Light reported near Back Gate Path,2026-10-15 10:39:59.973886677
+BCFF81C8,2026-10-14 15:11:00,Accident,Safety,Food Court,12.933928406553846,77.60548025545849,High,Reported,Accident reported near Food Court,
+0D97D4C4,2026-10-14 19:46:00,Broken Light,Facility,Library,12.935219292345154,77.60506683170254,Medium,Resolved,Broken Light reported near Library,2026-10-14 23:13:22.277662908
+FCBACCBC,2026-10-14 20:38:00,Unsafe Area,Safety,Back Gate Path,12.937203096976972,77.60811707599677,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-10-15 17:00:24.934600382
+7BD01F26,2026-10-15 12:11:00,Broken Furniture,Facility,Block 2,12.935993757000753,77.60548379973665,High,Resolved,Broken Furniture reported near Block 2,2026-10-16 01:00:57.411182523
+B1B7500C,2026-10-15 13:07:00,Theft,Safety,Parking Lot,12.932919874189047,77.60523388717829,Medium,Reported,Theft reported near Parking Lot,
+1EC16861,2026-10-15 13:35:00,Broken Furniture,Facility,Main Block,12.934531645611715,77.60616398075163,Low,Resolved,Broken Furniture reported near Main Block,2026-10-16 06:50:10.264417878
+BDD470BC,2026-10-15 14:22:00,Theft,Safety,Food Court,12.934096868453107,77.60586776586347,High,Resolved,Theft reported near Food Court,2026-10-16 02:07:50.140658514
+62247ECF,2026-10-15 19:14:00,Theft,Safety,Food Court,12.93395215663458,77.60520467208914,High,Resolved,Theft reported near Food Court,2026-10-16 14:58:28.263833115
+2344F5C4,2026-10-15 20:06:00,Theft,Safety,Block 3,12.933896268918907,77.60776912494717,Medium,Resolved,Theft reported near Block 3,2026-10-16 08:10:06.835296047
+38DB3619,2026-10-15 20:34:00,Broken Light,Facility,Block 3,12.933496039115552,77.60784704003063,High,Resolved,Broken Light reported near Block 3,2026-10-16 23:23:08.519702171
+80D2205C,2026-10-15 20:52:00,Harassment,Safety,Auditorium,12.936580279703787,77.6064766190722,Medium,Resolved,Harassment reported near Auditorium,2026-10-16 01:53:49.396715660
+9A963AE3,2026-10-15 21:16:00,Unsafe Area,Safety,Back Gate Path,12.937097776026492,77.60802278315255,High,Resolved,Unsafe Area reported near Back Gate Path,2026-10-15 22:38:26.307514768
+8782E898,2026-10-16 16:17:00,Medical Emergency,Safety,Parking Lot,12.932425604076347,77.60541957632394,High,Resolved,Medical Emergency reported near Parking Lot,2026-10-17 23:28:47.644374320
+10474CAF,2026-10-16 21:06:00,Unsafe Area,Safety,Hostel Road,12.933146612115172,77.608258666695,High,In Progress,Unsafe Area reported near Hostel Road,
+E83D0D8B,2026-10-16 22:11:00,Unsafe Area,Safety,Block 3,12.933753014460635,77.60764947096513,Low,Resolved,Unsafe Area reported near Block 3,2026-10-17 02:19:15.669420216
+CC2F39D8,2026-10-16 23:00:00,Broken Light,Facility,Main Block,12.934467670616808,77.60650262571389,Medium,Resolved,Broken Light reported near Main Block,2026-10-17 07:09:06.171436663
+4D5C844F,2026-10-17 10:24:00,Lift / Elevator Fault,Facility,Sports Ground,12.936480666727723,77.60507544577857,Low,Resolved,Lift / Elevator Fault reported near Sports Ground,2026-10-17 22:09:31.366924855
+3AFFB2DE,2026-10-17 10:53:00,Medical Emergency,Safety,Hostel Road,12.933231330959348,77.60809073843238,High,Resolved,Medical Emergency reported near Hostel Road,2026-10-18 05:58:45.136122276
+215D461D,2026-10-17 12:22:00,Accident,Safety,Food Court,12.934259316985985,77.60571632800176,High,Resolved,Accident reported near Food Court,2026-10-20 23:06:02.336223153
+541E9379,2026-10-17 15:06:00,Broken Light,Facility,Auditorium,12.936112168848682,77.60681837189472,Low,Resolved,Broken Light reported near Auditorium,2026-10-18 03:45:58.298632308
+59D26D57,2026-10-17 17:25:00,Lift / Elevator Fault,Facility,Auditorium,12.936288742392454,77.60686824690815,Low,Resolved,Lift / Elevator Fault reported near Auditorium,2026-10-18 03:31:25.608840839
+D5435CB5,2026-10-17 19:15:00,Unsafe Area,Safety,Food Court,12.933757779906834,77.60526788320685,Medium,Resolved,Unsafe Area reported near Food Court,2026-10-18 00:00:15.485908257
+354A6A56,2026-10-17 23:14:00,Harassment,Safety,Parking Lot,12.932693654714218,77.60548277047683,High,Resolved,Harassment reported near Parking Lot,2026-10-18 09:48:04.620747165
+6DC30C2B,2026-10-18 10:08:00,Water Leakage,Facility,Sports Ground,12.93697787846833,77.6047412361732,High,Resolved,Water Leakage reported near Sports Ground,2026-10-19 11:35:46.431175505
+EBEBE3F4,2026-10-18 14:03:00,Theft,Safety,Library,12.935045644490595,77.60518538946896,Low,Resolved,Theft reported near Library,2026-10-18 18:59:23.443874004
+E0DC8914,2026-10-18 16:18:00,Lift / Elevator Fault,Facility,Main Gate,12.93280810814313,77.60613248904565,Low,Resolved,Lift / Elevator Fault reported near Main Gate,2026-10-18 22:02:26.820110414
+210525B6,2026-10-18 16:29:00,Theft,Safety,Auditorium,12.936057747887542,77.60700430669506,Low,Resolved,Theft reported near Auditorium,2026-10-19 07:07:05.878642734
+C3BDAFF3,2026-10-18 21:03:00,Unsafe Area,Safety,Block 3,12.933633865180784,77.60771311580818,High,Resolved,Unsafe Area reported near Block 3,2026-10-19 12:16:23.255066861
+0A621CBA,2026-10-18 21:15:00,Theft,Safety,Food Court,12.934288624307843,77.60559090095398,Medium,Resolved,Theft reported near Food Court,2026-10-19 14:36:33.819047606
+CC3A01F9,2026-10-18 21:26:00,Harassment,Safety,Main Block,12.934268185487955,77.6058877661291,Medium,Resolved,Harassment reported near Main Block,2026-10-19 12:58:39.389800962
+EF81C37D,2026-10-19 08:40:00,Broken Furniture,Facility,Food Court,12.934447509237268,77.60515689829747,Medium,Resolved,Broken Furniture reported near Food Court,2026-10-19 19:00:58.949555516
+52AFEFC4,2026-10-19 09:11:00,Lift / Elevator Fault,Facility,Block 3,12.933818222195658,77.60778158307517,Low,Resolved,Lift / Elevator Fault reported near Block 3,2026-10-19 23:19:09.519882257
+442C5739,2026-10-19 12:58:00,Lift / Elevator Fault,Facility,Central Block,12.935192208385017,77.60736850452201,Low,Resolved,Lift / Elevator Fault reported near Central Block,2026-10-20 02:01:00.128059102
+34AB2CED,2026-10-19 13:12:00,Lift / Elevator Fault,Facility,Library,12.935068144702091,77.60527420530627,High,Resolved,Lift / Elevator Fault reported near Library,2026-10-19 20:27:24.396845140
+6D1B0DA3,2026-10-19 13:39:00,Accident,Safety,Main Gate,12.933224128806952,77.60648209381793,Critical,Resolved,Accident reported near Main Gate,2026-10-20 22:07:15.383682277
+CA908D98,2026-10-19 16:48:00,Water Leakage,Facility,Library,12.935541493402578,77.60533338318997,Low,Resolved,Water Leakage reported near Library,2026-10-20 08:29:16.065577632
+7EEF9B75,2026-10-19 21:42:00,Broken Light,Facility,Parking Lot,12.932856780261844,77.60556547474931,Medium,Resolved,Broken Light reported near Parking Lot,2026-10-20 03:38:06.732373646
+4F1D2851,2026-10-19 23:53:00,Broken Light,Facility,Parking Lot,12.932392238496256,77.60532110247401,Medium,Resolved,Broken Light reported near Parking Lot,2026-10-20 10:20:42.050713362
+8C897140,2026-10-20 13:05:00,Theft,Safety,Food Court,12.934273612091587,77.605373161466,Medium,Resolved,Theft reported near Food Court,2026-10-21 01:56:17.468594819
+B5FB6923,2026-10-20 15:22:00,Broken Furniture,Facility,Block 2,12.935592626546102,77.60523243768526,Low,Resolved,Broken Furniture reported near Block 2,2026-10-21 19:17:54.134010098
+B1B709D9,2026-10-20 16:05:00,Accident,Safety,Main Gate,12.932665849414667,77.60652909470872,Medium,Resolved,Accident reported near Main Gate,2026-10-24 12:54:19.770067771
+3B5D9B97,2026-10-20 17:53:00,Accident,Safety,Block 3,12.933862750871228,77.60774996105494,High,Resolved,Accident reported near Block 3,2026-10-21 09:01:29.520242718
+B0D719C7,2026-10-20 21:18:00,Unsafe Area,Safety,Block 2,12.936028147695836,77.605614610478,Low,Resolved,Unsafe Area reported near Block 2,2026-10-22 06:22:33.644671818
+19EF8958,2026-10-20 21:40:00,Theft,Safety,Parking Lot,12.932454767733027,77.60559773035878,Medium,Resolved,Theft reported near Parking Lot,2026-10-21 07:32:31.723792095
+BC4EFF3C,2026-10-20 22:52:00,Broken Light,Facility,Parking Lot,12.932407463813412,77.60528163496463,Medium,Resolved,Broken Light reported near Parking Lot,2026-10-21 10:14:40.133238622
+DFAA1713,2026-10-21 15:14:00,Broken Furniture,Facility,Central Block,12.935244055479709,77.6071782991995,Low,Resolved,Broken Furniture reported near Central Block,2026-10-24 11:30:09.900755468
+8210C299,2026-10-21 18:46:00,Broken Furniture,Facility,Block 3,12.933580791471478,77.6077783660951,Low,In Progress,Broken Furniture reported near Block 3,
+3C53F589,2026-10-21 23:43:00,Broken Light,Facility,Parking Lot,12.932474155352756,77.60522282547585,High,Resolved,Broken Light reported near Parking Lot,2026-10-22 04:42:23.930797347
+46D56E86,2026-10-22 07:31:00,Accident,Safety,Parking Lot,12.932527290626325,77.60525081220072,Medium,Resolved,Accident reported near Parking Lot,2026-10-22 19:11:10.316505204
+B887E5BE,2026-10-22 09:48:00,Lift / Elevator Fault,Facility,Parking Lot,12.932689428233903,77.6054841446775,Low,Resolved,Lift / Elevator Fault reported near Parking Lot,2026-10-22 15:01:19.453425374
+1EE49EA8,2026-10-22 10:19:00,Broken Furniture,Facility,Hostel Road,12.933336670267568,77.60863788456592,Low,Resolved,Broken Furniture reported near Hostel Road,2026-10-23 07:19:36.716701374
+3F2C677E,2026-10-22 14:04:00,Theft,Safety,Central Block,12.935396892221663,77.6070712108521,Medium,Resolved,Theft reported near Central Block,2026-10-23 07:29:21.856844099
+7BECF99E,2026-10-22 14:32:00,Medical Emergency,Safety,Sports Ground,12.936675802963988,77.60503773823842,Low,Resolved,Medical Emergency reported near Sports Ground,2026-10-24 02:10:13.693233064
+E08668C6,2026-10-22 15:41:00,Medical Emergency,Safety,Food Court,12.934299258040278,77.60539143673633,Medium,Resolved,Medical Emergency reported near Food Court,2026-10-23 12:36:41.016124367
+EC54B097,2026-10-22 16:29:00,Broken Furniture,Facility,Hostel Road,12.933029203468058,77.60811813501182,Medium,Resolved,Broken Furniture reported near Hostel Road,2026-10-23 02:44:42.680515154
+99F2ABDF,2026-10-22 19:25:00,Unsafe Area,Safety,Block 2,12.93580188623877,77.60596591142131,Medium,Resolved,Unsafe Area reported near Block 2,2026-10-24 11:54:43.691738910
+B82B2B78,2026-10-22 21:07:00,Broken Light,Facility,Back Gate Path,12.93688868536112,77.6077640135315,Low,Resolved,Broken Light reported near Back Gate Path,2026-10-23 17:16:26.418394177
+4F31E2D8,2026-10-23 08:28:00,Broken Furniture,Facility,Main Block,12.934480601043123,77.60630095480525,Medium,Resolved,Broken Furniture reported near Main Block,2026-10-24 01:58:44.671624980
+7CCCEDAC,2026-10-23 09:30:00,Lift / Elevator Fault,Facility,Block 2,12.93563993815226,77.6058417826222,Low,Resolved,Lift / Elevator Fault reported near Block 2,2026-10-24 05:22:16.083704062
+6F7A8FDC,2026-10-23 14:08:00,Accident,Safety,Sports Ground,12.936286527399378,77.60473970202496,Medium,Reported,Accident reported near Sports Ground,
+51A2A865,2026-10-23 15:17:00,Accident,Safety,Back Gate Path,12.936905776625878,77.60829173760418,Low,Reported,Accident reported near Back Gate Path,
+E159F948,2026-10-23 18:40:00,Theft,Safety,Food Court,12.93420395509203,77.60548722671128,Low,Resolved,Theft reported near Food Court,2026-10-24 00:19:42.097208064
+59D56DFA,2026-10-23 20:22:00,Theft,Safety,Parking Lot,12.932771795479242,77.60528325113354,High,Resolved,Theft reported near Parking Lot,2026-10-23 23:57:48.755311632
+6FF32E55,2026-10-24 09:06:00,Broken Furniture,Facility,Back Gate Path,12.937122842694132,77.60783856748174,Medium,Resolved,Broken Furniture reported near Back Gate Path,2026-10-24 19:44:04.986976947
+42312E73,2026-10-24 19:24:00,Broken Light,Facility,Block 2,12.93577136850724,77.60550025693136,High,Resolved,Broken Light reported near Block 2,2026-10-24 23:21:27.119833293
+EC4ED05F,2026-10-24 20:39:00,Theft,Safety,Block 3,12.933710380609758,77.60754747331778,Medium,Resolved,Theft reported near Block 3,2026-10-25 02:32:17.643881481
+19A6BE66,2026-10-24 20:42:00,Unsafe Area,Safety,Central Block,12.93519595013121,77.60746792300003,Low,Resolved,Unsafe Area reported near Central Block,2026-10-25 22:29:12.597577120
+0326DA41,2026-10-24 20:58:00,Theft,Safety,Library,12.934933698726372,77.60531386920441,Low,In Progress,Theft reported near Library,
+8B6F78C4,2026-10-24 22:05:00,Unsafe Area,Safety,Block 3,12.933937257582526,77.60742686008155,Low,Resolved,Unsafe Area reported near Block 3,2026-10-25 10:08:04.629308628
+E1EA1047,2026-10-25 08:26:00,Accident,Safety,Sports Ground,12.936662830128357,77.60477755528142,Medium,Resolved,Accident reported near Sports Ground,2026-10-26 15:32:47.284460625
+DE2635FC,2026-10-25 08:37:00,Lift / Elevator Fault,Facility,Auditorium,12.936041896944996,77.60669000012729,Low,Resolved,Lift / Elevator Fault reported near Auditorium,2026-10-26 08:35:48.897465705
+B86565DF,2026-10-25 10:59:00,Water Leakage,Facility,Sports Ground,12.936616548980608,77.60472154827616,Low,Reported,Water Leakage reported near Sports Ground,
+E4E513DC,2026-10-25 14:27:00,Water Leakage,Facility,Main Gate,12.933046282736193,77.60649916557631,Medium,Resolved,Water Leakage reported near Main Gate,2026-10-25 22:17:34.437420489
+B3A46AD4,2026-10-25 14:48:00,Broken Furniture,Facility,Block 2,12.935883489662162,77.60535816897698,High,Resolved,Broken Furniture reported near Block 2,2026-10-25 19:44:43.573619157
+620B5B1B,2026-10-25 16:06:00,Broken Furniture,Facility,Parking Lot,12.93228301649462,77.60543228680767,Medium,Resolved,Broken Furniture reported near Parking Lot,2026-10-26 02:37:40.660966519
+F62B8423,2026-10-25 16:19:00,Lift / Elevator Fault,Facility,Block 2,12.935650251604423,77.60573600035688,Medium,Resolved,Lift / Elevator Fault reported near Block 2,2026-10-26 01:04:30.554442937
+DFE9DF8E,2026-10-25 17:28:00,Broken Light,Facility,Parking Lot,12.932488037447142,77.60531641537753,Low,Resolved,Broken Light reported near Parking Lot,2026-10-26 02:37:22.986159318
+4DB6A31A,2026-10-25 18:49:00,Unsafe Area,Safety,Hostel Road,12.933383006232921,77.60835385792342,Medium,Resolved,Unsafe Area reported near Hostel Road,2026-10-27 05:08:35.271032633
+962DDCF6,2026-10-25 19:07:00,Theft,Safety,Library,12.93509265562367,77.60511886319733,Medium,Resolved,Theft reported near Library,2026-10-25 22:50:45.636982131
+2282D130,2026-10-25 19:22:00,Broken Light,Facility,Central Block,12.935075426940914,77.60694561661073,Medium,Resolved,Broken Light reported near Central Block,2026-10-26 07:22:02.702386283
+58B9A9DA,2026-10-25 19:26:00,Broken Light,Facility,Back Gate Path,12.93716384037582,77.60767650109604,Low,Resolved,Broken Light reported near Back Gate Path,2026-10-26 04:29:46.819825489
+30026123,2026-10-25 21:54:00,Broken Light,Facility,Back Gate Path,12.937049875965887,77.60810854379513,Low,Resolved,Broken Light reported near Back Gate Path,2026-10-27 20:53:59.452903930
+0960A428,2026-10-25 22:42:00,Harassment,Safety,Block 2,12.93585872021576,77.60591788236611,Critical,Resolved,Harassment reported near Block 2,2026-10-26 03:54:09.776482695
+5F108A78,2026-10-26 10:16:00,Medical Emergency,Safety,Library,12.934837896972244,77.60526180476047,High,Resolved,Medical Emergency reported near Library,2026-10-26 13:43:30.656365853
+215C62E2,2026-10-26 14:16:00,Broken Furniture,Facility,Library,12.93523688247061,77.60514545010402,Low,Resolved,Broken Furniture reported near Library,2026-10-28 02:42:28.863898108
+AE54A6FC,2026-10-26 14:28:00,Accident,Safety,Hostel Road,12.933262402408797,77.60779612325888,High,Resolved,Accident reported near Hostel Road,2026-10-28 23:33:30.790433999
+7DD666C3,2026-10-26 18:46:00,Broken Light,Facility,Back Gate Path,12.93691140282666,77.60778831451803,High,Resolved,Broken Light reported near Back Gate Path,2026-10-27 04:39:44.527212770
+B7EF7AA9,2026-10-26 20:34:00,Unsafe Area,Safety,Back Gate Path,12.937086396170814,77.60789612318695,High,Resolved,Unsafe Area reported near Back Gate Path,2026-10-27 11:14:58.876266095
+7F37568A,2026-10-26 21:33:00,Unsafe Area,Safety,Back Gate Path,12.93712846983626,77.60792758837555,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-10-28 02:32:12.083481536
+CD27605B,2026-10-27 06:57:00,Water Leakage,Facility,Main Block,12.935048033468123,77.60620666396808,Medium,Resolved,Water Leakage reported near Main Block,2026-10-27 11:20:58.078112644
+343589A9,2026-10-27 13:42:00,Water Leakage,Facility,Central Block,12.935255658889217,77.60713581701482,Low,Resolved,Water Leakage reported near Central Block,2026-10-27 22:09:42.164724546
+B98230D0,2026-10-27 15:57:00,Unsafe Area,Safety,Hostel Road,12.932722070845161,77.6080988942324,High,Resolved,Unsafe Area reported near Hostel Road,2026-10-28 07:18:10.235534833
+9533EAF1,2026-10-27 16:49:00,Broken Furniture,Facility,Parking Lot,12.932699184523656,77.60546553266448,Medium,Resolved,Broken Furniture reported near Parking Lot,2026-10-28 01:54:46.097915290
+07910643,2026-10-27 19:45:00,Broken Light,Facility,Sports Ground,12.93634138868738,77.60501977727115,Medium,Resolved,Broken Light reported near Sports Ground,2026-10-28 02:34:05.514112172
+B612FA31,2026-10-27 20:07:00,Broken Light,Facility,Food Court,12.934071050347153,77.60551489844286,High,Resolved,Broken Light reported near Food Court,2026-10-28 03:35:14.713075338
+3AA8FD55,2026-10-27 20:27:00,Unsafe Area,Safety,Hostel Road,12.933565686594784,77.60803707504188,High,Resolved,Unsafe Area reported near Hostel Road,2026-10-28 03:05:09.684054038
+98937D6C,2026-10-27 22:58:00,Unsafe Area,Safety,Food Court,12.934053401609528,77.60552958388398,Low,Resolved,Unsafe Area reported near Food Court,2026-10-28 06:31:24.112855234
+BACFB530,2026-10-27 23:31:00,Unsafe Area,Safety,Main Gate,12.933246110742642,77.60655545442427,Critical,Resolved,Unsafe Area reported near Main Gate,2026-10-28 03:37:48.495737757
+3E7A8452,2026-10-28 09:33:00,Accident,Safety,Sports Ground,12.936612637442726,77.60501630339448,High,Resolved,Accident reported near Sports Ground,2026-11-01 18:29:12.002494850
+2D81A112,2026-10-28 12:37:00,Accident,Safety,Central Block,12.935328287881559,77.6070983111552,Critical,Resolved,Accident reported near Central Block,2026-10-28 18:15:24.973537043
+A6E5643E,2026-10-28 14:03:00,Lift / Elevator Fault,Facility,Hostel Road,12.93336632049981,77.60831127095588,High,Resolved,Lift / Elevator Fault reported near Hostel Road,2026-10-29 07:49:26.874694660
+E0531214,2026-10-28 17:40:00,Broken Light,Facility,Parking Lot,12.932806139961341,77.60506176499736,Low,Resolved,Broken Light reported near Parking Lot,2026-10-29 07:18:07.119308022
+72B573B6,2026-10-28 18:39:00,Unsafe Area,Safety,Back Gate Path,12.937091257553725,77.60822199717046,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-10-28 23:50:32.867380043
+146690E3,2026-10-28 19:31:00,Harassment,Safety,Parking Lot,12.932517368178193,77.60529108651917,High,Reported,Harassment reported near Parking Lot,
+343D8557,2026-10-28 20:54:00,Broken Light,Facility,Hostel Road,12.932989300724545,77.60808990302947,Medium,Resolved,Broken Light reported near Hostel Road,2026-10-29 11:04:48.960756101
+8009EFBB,2026-10-28 21:12:00,Theft,Safety,Food Court,12.933894560022319,77.60542089604894,High,Resolved,Theft reported near Food Court,2026-10-28 23:53:18.655837346
+AD16A325,2026-10-28 22:04:00,Harassment,Safety,Back Gate Path,12.936774436036822,77.60813913467297,High,Resolved,Harassment reported near Back Gate Path,2026-10-29 09:26:34.697624698
+721F3B06,2026-10-29 09:07:00,Accident,Safety,Parking Lot,12.932795810274186,77.60539117237823,Medium,Resolved,Accident reported near Parking Lot,2026-11-01 08:02:30.755748094
+9A3F4C6C,2026-10-29 11:04:00,Water Leakage,Facility,Block 3,12.933744307539992,77.60776519460686,Low,Resolved,Water Leakage reported near Block 3,2026-10-30 20:10:15.344104469
+5D9E5182,2026-10-29 14:13:00,Broken Light,Facility,Hostel Road,12.933201330770629,77.60789067635862,Medium,Resolved,Broken Light reported near Hostel Road,2026-10-29 22:15:03.859003853
+C273B7E0,2026-10-29 15:49:00,Unsafe Area,Safety,Back Gate Path,12.936750706791013,77.60814295522212,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-10-30 07:13:20.201710621
+429B6341,2026-10-29 16:40:00,Accident,Safety,Sports Ground,12.936733920199407,77.60482128097698,Low,Resolved,Accident reported near Sports Ground,2026-11-01 02:33:19.426095305
+34687966,2026-10-29 18:09:00,Theft,Safety,Library,12.934947499215575,77.60500406456129,Medium,Resolved,Theft reported near Library,2026-10-30 01:23:46.676346686
+66634E86,2026-10-29 19:12:00,Broken Light,Facility,Parking Lot,12.932704561976708,77.60555164916933,Medium,Resolved,Broken Light reported near Parking Lot,2026-10-30 03:33:41.697711305
+5842E514,2026-10-29 21:42:00,Broken Light,Facility,Back Gate Path,12.937194878053692,77.60787878455535,Low,Resolved,Broken Light reported near Back Gate Path,2026-10-31 05:37:28.466850169
+27B1B2A5,2026-10-30 15:10:00,Broken Light,Facility,Auditorium,12.936097630965783,77.60732282094898,Medium,Resolved,Broken Light reported near Auditorium,2026-10-30 18:22:05.932409588
+2C108E51,2026-10-30 16:03:00,Water Leakage,Facility,Hostel Road,12.932859114715427,77.60802914179186,Low,Resolved,Water Leakage reported near Hostel Road,2026-10-31 03:51:31.139138128
+89E97700,2026-10-30 16:58:00,Broken Light,Facility,Block 3,12.933830919052214,77.60761861169358,Medium,Resolved,Broken Light reported near Block 3,2026-10-31 02:13:07.092763794
+D418AA19,2026-10-30 20:06:00,Harassment,Safety,Central Block,12.935218207326178,77.60711278753188,Medium,Resolved,Harassment reported near Central Block,2026-10-31 09:31:35.526164200
+98ABE456,2026-10-31 05:42:00,Accident,Safety,Sports Ground,12.9366099833697,77.60501604134222,Medium,Resolved,Accident reported near Sports Ground,2026-11-02 09:42:43.616817008
+19539390,2026-10-31 09:54:00,Broken Furniture,Facility,Sports Ground,12.936426507160283,77.60491155576561,High,Resolved,Broken Furniture reported near Sports Ground,2026-10-31 14:02:40.817048637
+89280F3F,2026-10-31 10:47:00,Accident,Safety,Auditorium,12.936352389533866,77.60658570263445,Low,Resolved,Accident reported near Auditorium,2026-11-03 19:26:47.450072810
+32575798,2026-10-31 11:22:00,Broken Furniture,Facility,Food Court,12.934214082833522,77.6053138705298,Low,Resolved,Broken Furniture reported near Food Court,2026-11-01 19:28:29.511749914
+F806DB69,2026-10-31 14:31:00,Water Leakage,Facility,Food Court,12.933977025930412,77.60548713518723,Low,Resolved,Water Leakage reported near Food Court,2026-10-31 21:13:14.952244618
+AF9A2C76,2026-10-31 17:21:00,Water Leakage,Facility,Block 2,12.935922837293829,77.6057164205518,Low,Resolved,Water Leakage reported near Block 2,2026-11-01 10:35:29.524054843
+8B7FBEBB,2026-10-31 18:09:00,Broken Light,Facility,Hostel Road,12.933532196067912,77.60845648911133,Low,Resolved,Broken Light reported near Hostel Road,2026-10-31 22:57:59.798865861
+4BF8E72D,2026-10-31 19:16:00,Theft,Safety,Parking Lot,12.932514419771039,77.6054852089214,Medium,Resolved,Theft reported near Parking Lot,2026-11-01 12:28:53.873704371
+9EFF8697,2026-10-31 21:02:00,Broken Light,Facility,Back Gate Path,12.937088403002752,77.60797501092644,Low,Resolved,Broken Light reported near Back Gate Path,2026-11-01 07:42:18.102818579
+8DB60148,2026-10-31 21:52:00,Broken Light,Facility,Auditorium,12.936133656339061,77.60685496482792,Medium,Resolved,Broken Light reported near Auditorium,2026-11-01 17:36:19.430475477
+3DC0E559,2026-11-01 09:54:00,Water Leakage,Facility,Main Gate,12.933000730434394,77.60662843930373,Medium,Resolved,Water Leakage reported near Main Gate,2026-11-02 05:06:03.773598846
+4EB58685,2026-11-01 12:41:00,Medical Emergency,Safety,Sports Ground,12.93661756957022,77.60475144241464,High,Resolved,Medical Emergency reported near Sports Ground,2026-11-01 23:45:11.456877900
+E4FE5929,2026-11-01 13:11:00,Water Leakage,Facility,Auditorium,12.936111563462008,77.60677583221045,High,Resolved,Water Leakage reported near Auditorium,2026-11-02 11:38:54.204170892
+0BB473E8,2026-11-01 16:28:00,Unsafe Area,Safety,Parking Lot,12.932635761938105,77.60551459638391,Medium,Resolved,Unsafe Area reported near Parking Lot,2026-11-02 01:18:59.272016089
+9DFD089B,2026-11-02 15:36:00,Lift / Elevator Fault,Facility,Block 2,12.935716518467483,77.60584371877529,Low,Resolved,Lift / Elevator Fault reported near Block 2,2026-11-03 05:20:07.023062428
+FFAE9EF6,2026-11-02 15:52:00,Broken Furniture,Facility,Block 3,12.933772076309722,77.60773207929299,Low,Resolved,Broken Furniture reported near Block 3,2026-11-03 02:53:50.287877837
+955F3BF6,2026-11-02 19:17:00,Unsafe Area,Safety,Parking Lot,12.932478713090244,77.60515960831115,Low,Resolved,Unsafe Area reported near Parking Lot,2026-11-03 23:11:01.834869441
+D08FA56C,2026-11-02 21:49:00,Harassment,Safety,Back Gate Path,12.93680636405906,77.60808726608637,High,Resolved,Harassment reported near Back Gate Path,2026-11-02 23:08:05.682479442
+8638E3C2,2026-11-03 10:10:00,Broken Furniture,Facility,Sports Ground,12.936559740659423,77.60492270292256,High,Resolved,Broken Furniture reported near Sports Ground,2026-11-03 23:01:53.415434994
+01F4FCE2,2026-11-03 12:10:00,Broken Furniture,Facility,Back Gate Path,12.937079352618168,77.60797529755978,High,Resolved,Broken Furniture reported near Back Gate Path,2026-11-03 16:14:43.700191214
+F48AE443,2026-11-03 13:55:00,Lift / Elevator Fault,Facility,Central Block,12.935097635310504,77.60716610306112,High,Resolved,Lift / Elevator Fault reported near Central Block,2026-11-04 07:17:26.716319229
+3F122A42,2026-11-03 16:05:00,Lift / Elevator Fault,Facility,Main Block,12.934421149057478,77.60638296549483,Medium,Resolved,Lift / Elevator Fault reported near Main Block,2026-11-04 06:00:45.883477945
+69F6292E,2026-11-03 17:50:00,Unsafe Area,Safety,Back Gate Path,12.937142281643425,77.60781228250111,High,Resolved,Unsafe Area reported near Back Gate Path,2026-11-04 06:36:52.433459973
+438B7C9A,2026-11-03 19:46:00,Unsafe Area,Safety,Back Gate Path,12.936869785760658,77.60812430021629,High,Resolved,Unsafe Area reported near Back Gate Path,2026-11-04 21:43:32.484580520
+4DEE51C4,2026-11-03 19:53:00,Broken Light,Facility,Back Gate Path,12.936341005274162,77.60791671041076,Low,Resolved,Broken Light reported near Back Gate Path,2026-11-04 11:55:22.641487695
+29371992,2026-11-03 20:57:00,Theft,Safety,Library,12.934833008441244,77.60497733108313,Medium,Resolved,Theft reported near Library,2026-11-04 07:26:02.403697306
+1077D8A5,2026-11-04 05:15:00,Accident,Safety,Central Block,12.935303263533404,77.60715677488129,Low,Resolved,Accident reported near Central Block,2026-11-07 17:55:46.739317455
+466AC90A,2026-11-04 12:30:00,Unsafe Area,Safety,Hostel Road,12.933209681931828,77.6082880978083,Low,Resolved,Unsafe Area reported near Hostel Road,2026-11-05 20:26:31.541321403
+02510C44,2026-11-04 13:01:00,Water Leakage,Facility,Back Gate Path,12.937259973819899,77.60801988077577,Low,Resolved,Water Leakage reported near Back Gate Path,2026-11-05 01:10:22.796651738
+8F52B69A,2026-11-04 14:27:00,Water Leakage,Facility,Block 3,12.933490061828559,77.60781726875086,Low,Resolved,Water Leakage reported near Block 3,2026-11-04 22:44:40.768851639
+2387D39E,2026-11-04 15:23:00,Accident,Safety,Library,12.934738466188806,77.60509282360691,Critical,Resolved,Accident reported near Library,2026-11-04 21:24:21.575731922
+54480D6D,2026-11-04 21:12:00,Unsafe Area,Safety,Parking Lot,12.932885755974574,77.60518348735874,Low,Resolved,Unsafe Area reported near Parking Lot,2026-11-08 17:34:28.111062821
+D389A867,2026-11-04 21:42:00,Broken Light,Facility,Main Block,12.934629567668596,77.60605847809883,Low,Resolved,Broken Light reported near Main Block,2026-11-05 04:52:14.124697827
+854C7F61,2026-11-05 08:22:00,Accident,Safety,Main Gate,12.932943357410037,77.60650072918516,Low,Resolved,Accident reported near Main Gate,2026-11-07 14:44:55.608346132
+AA6F0230,2026-11-05 14:07:00,Unsafe Area,Safety,Back Gate Path,12.936961549837367,77.60810463953737,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-11-06 07:41:17.947169409
+F6A00127,2026-11-05 15:18:00,Theft,Safety,Parking Lot,12.932274474255966,77.60525942212418,Medium,Resolved,Theft reported near Parking Lot,2026-11-06 03:54:42.022144961
+BFAA1444,2026-11-05 15:59:00,Broken Light,Facility,Parking Lot,12.93255463881375,77.60526335192337,Medium,Resolved,Broken Light reported near Parking Lot,2026-11-06 05:08:32.308864901
+27B2EB07,2026-11-05 19:43:00,Theft,Safety,Food Court,12.934130471800184,77.6053286494162,High,Resolved,Theft reported near Food Court,2026-11-06 05:20:44.470915088
+D1FAB3B9,2026-11-06 13:08:00,Theft,Safety,Parking Lot,12.932377547086338,77.60556185537466,Medium,Resolved,Theft reported near Parking Lot,2026-11-06 19:38:01.696373182
+AD7FE9EE,2026-11-06 13:41:00,Harassment,Safety,Back Gate Path,12.937112396876557,77.60760883195263,Critical,Resolved,Harassment reported near Back Gate Path,2026-11-07 03:28:44.701118506
+B3CA7430,2026-11-06 14:30:00,Broken Furniture,Facility,Food Court,12.934106134051282,77.6053652339297,Low,Resolved,Broken Furniture reported near Food Court,2026-11-06 21:49:23.117763797
+2C32C4B9,2026-11-06 14:59:00,Accident,Safety,Main Gate,12.932917720789414,77.60637282386824,Medium,Resolved,Accident reported near Main Gate,2026-11-08 18:06:13.093999480
+E5C1809F,2026-11-06 16:16:00,Harassment,Safety,Library,12.935050580284473,77.60487615072647,High,Resolved,Harassment reported near Library,2026-11-06 21:07:54.504903571
+6CB4FF97,2026-11-06 20:02:00,Unsafe Area,Safety,Main Gate,12.933039632406876,77.60670866446956,Low,Resolved,Unsafe Area reported near Main Gate,2026-11-07 04:57:17.577978981
+1208D6D8,2026-11-06 20:37:00,Accident,Safety,Main Gate,12.933108283237157,77.60650920295589,Medium,Resolved,Accident reported near Main Gate,2026-11-08 13:24:54.131528801
+9A4F345A,2026-11-06 21:25:00,Theft,Safety,Block 2,12.935841140788904,77.60559095517061,Low,Resolved,Theft reported near Block 2,2026-11-07 07:00:22.676454846
+FA6F9C15,2026-11-07 14:23:00,Water Leakage,Facility,Main Gate,12.932850975362935,77.60627802490401,Medium,Resolved,Water Leakage reported near Main Gate,2026-11-07 17:10:46.153300643
+8FF65308,2026-11-07 15:33:00,Water Leakage,Facility,Sports Ground,12.936686763838454,77.6052172635784,Medium,In Progress,Water Leakage reported near Sports Ground,
+7AABB728,2026-11-07 16:39:00,Lift / Elevator Fault,Facility,Parking Lot,12.932317697754042,77.6054374527986,Medium,Resolved,Lift / Elevator Fault reported near Parking Lot,2026-11-08 00:53:47.605784112
+E5A1170B,2026-11-07 17:30:00,Lift / Elevator Fault,Facility,Hostel Road,12.933231731753047,77.60834334439798,Low,Resolved,Lift / Elevator Fault reported near Hostel Road,2026-11-08 14:43:21.699241798
+11108DE5,2026-11-07 17:48:00,Broken Light,Facility,Parking Lot,12.932355435050425,77.60559414065985,Low,Resolved,Broken Light reported near Parking Lot,2026-11-08 06:50:45.453652668
+C83351C2,2026-11-07 19:02:00,Broken Light,Facility,Food Court,12.934021661317713,77.60548491920952,Low,Resolved,Broken Light reported near Food Court,2026-11-08 07:47:27.995421403
+EA052D27,2026-11-07 19:06:00,Theft,Safety,Library,12.93510199009279,77.60531521628441,Medium,Resolved,Theft reported near Library,2026-11-08 10:13:50.351301022
+A9F3721D,2026-11-07 19:33:00,Theft,Safety,Parking Lot,12.932159573755573,77.60542882998796,Medium,Resolved,Theft reported near Parking Lot,2026-11-08 15:46:41.409749438
+CE7B3555,2026-11-07 20:05:00,Harassment,Safety,Back Gate Path,12.936738341306098,77.6077855170695,Critical,Resolved,Harassment reported near Back Gate Path,2026-11-08 06:17:21.565309643
+1BAF9B7E,2026-11-07 20:41:00,Theft,Safety,Parking Lot,12.932667930736908,77.60483803632454,Medium,Resolved,Theft reported near Parking Lot,2026-11-08 06:32:28.562447212
+3848C366,2026-11-07 21:14:00,Broken Light,Facility,Hostel Road,12.93303529536402,77.6079311704341,Medium,Resolved,Broken Light reported near Hostel Road,2026-11-08 04:56:46.999542554
+51FE5575,2026-11-07 21:48:00,Broken Light,Facility,Auditorium,12.935985547421344,77.60678215697804,Low,Resolved,Broken Light reported near Auditorium,2026-11-09 09:13:51.241463267
+A357C34B,2026-11-07 22:36:00,Broken Light,Facility,Hostel Road,12.933420386236712,77.60809673170618,Low,Resolved,Broken Light reported near Hostel Road,2026-11-08 09:56:23.840716303
+76E70BD8,2026-11-08 18:01:00,Unsafe Area,Safety,Back Gate Path,12.937083345970063,77.60763883643584,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-11-09 05:00:48.792264483
+E7E48336,2026-11-08 18:05:00,Broken Light,Facility,Library,12.93494508811111,77.60514451687136,Medium,Reported,Broken Light reported near Library,
+5E54B390,2026-11-08 18:36:00,Accident,Safety,Main Gate,12.933281540257287,77.60644047851794,Low,Resolved,Accident reported near Main Gate,2026-11-09 22:56:19.813226980
+BEEDFCAC,2026-11-08 20:11:00,Broken Light,Facility,Hostel Road,12.93287904528523,77.60804382852493,Low,Resolved,Broken Light reported near Hostel Road,2026-11-09 20:21:50.219413653
+F295A4E7,2026-11-09 08:37:00,Lift / Elevator Fault,Facility,Central Block,12.935010514611985,77.60689553468941,Low,Resolved,Lift / Elevator Fault reported near Central Block,2026-11-09 20:26:58.365205754
+2FF61A24,2026-11-09 10:43:00,Lift / Elevator Fault,Facility,Block 3,12.933586151189159,77.60771578408004,Medium,Resolved,Lift / Elevator Fault reported near Block 3,2026-11-10 06:58:22.220636508
+BD336851,2026-11-09 10:54:00,Broken Furniture,Facility,Auditorium,12.936587934533488,77.6069372160678,Medium,Resolved,Broken Furniture reported near Auditorium,2026-11-09 18:17:24.392511005
+D17AFC65,2026-11-09 13:15:00,Lift / Elevator Fault,Facility,Hostel Road,12.93305370682386,77.60804786402623,Low,Resolved,Lift / Elevator Fault reported near Hostel Road,2026-11-10 00:37:07.344796256
+70FF3F22,2026-11-09 14:21:00,Unsafe Area,Safety,Hostel Road,12.933529354840577,77.60816124235434,High,Resolved,Unsafe Area reported near Hostel Road,2026-11-10 03:10:17.593243608
+26DAF9B2,2026-11-09 18:36:00,Broken Light,Facility,Block 3,12.933790520699718,77.60745625123033,Medium,Resolved,Broken Light reported near Block 3,2026-11-10 08:17:20.407394527
+227E7734,2026-11-09 19:16:00,Broken Light,Facility,Library,12.935253822691097,77.6051434510745,Medium,Resolved,Broken Light reported near Library,2026-11-10 12:47:51.362383470
+E99F337D,2026-11-09 20:17:00,Harassment,Safety,Block 2,12.935469619127947,77.60603501650164,Critical,Resolved,Harassment reported near Block 2,2026-11-09 22:39:54.912039312
+DB4C1AA3,2026-11-10 08:40:00,Lift / Elevator Fault,Facility,Main Gate,12.93279062410186,77.60656840874391,Low,Resolved,Lift / Elevator Fault reported near Main Gate,2026-11-11 20:47:03.714739718
+94FAA80E,2026-11-10 12:24:00,Theft,Safety,Block 2,12.936026811130507,77.60568255978293,High,Resolved,Theft reported near Block 2,2026-11-10 18:27:53.748029673
+18EEC018,2026-11-10 17:54:00,Broken Light,Facility,Hostel Road,12.933016091352103,77.6080964978776,High,Resolved,Broken Light reported near Hostel Road,2026-11-11 08:22:31.021388241
+1FDB3184,2026-11-10 18:54:00,Lift / Elevator Fault,Facility,Main Gate,12.93308715628111,77.60676218528181,Medium,Resolved,Lift / Elevator Fault reported near Main Gate,2026-11-11 16:16:11.231048786
+DA5543BA,2026-11-10 20:18:00,Unsafe Area,Safety,Hostel Road,12.933150672825121,77.60811709009877,Medium,Reported,Unsafe Area reported near Hostel Road,
+79F7E2BF,2026-11-11 09:46:00,Broken Furniture,Facility,Back Gate Path,12.936960467373927,77.60796412361113,Medium,Resolved,Broken Furniture reported near Back Gate Path,2026-11-11 15:08:07.985671529
+C878DD7B,2026-11-11 09:54:00,Broken Furniture,Facility,Library,12.935339230933318,77.60518099138936,Medium,Resolved,Broken Furniture reported near Library,2026-11-11 17:50:39.523058735
+F62EBA4E,2026-11-11 11:12:00,Water Leakage,Facility,Hostel Road,12.933087134013258,77.6083381474553,Medium,In Progress,Water Leakage reported near Hostel Road,
+25CADF5D,2026-11-11 12:29:00,Accident,Safety,Food Court,12.933867839193892,77.60542624563625,Medium,Resolved,Accident reported near Food Court,2026-11-12 05:56:51.679429982
+89A02AB6,2026-11-11 12:42:00,Broken Furniture,Facility,Block 3,12.933329559296597,77.60774507164294,Medium,Resolved,Broken Furniture reported near Block 3,2026-11-12 09:36:34.291438964
+9C064B8E,2026-11-11 15:28:00,Water Leakage,Facility,Central Block,12.93526390649353,77.60729426197535,Low,Resolved,Water Leakage reported near Central Block,2026-11-12 17:15:12.155976380
+F684D6C2,2026-11-11 19:11:00,Theft,Safety,Parking Lot,12.932540897791405,77.60540905921705,Medium,Resolved,Theft reported near Parking Lot,2026-11-12 11:19:44.275153094
+F136F9BA,2026-11-11 20:35:00,Broken Light,Facility,Main Gate,12.933165849025185,77.6064179888229,Low,In Progress,Broken Light reported near Main Gate,
+48BBBC60,2026-11-11 23:09:00,Unsafe Area,Safety,Food Court,12.933867612410992,77.60567667589218,Medium,Reported,Unsafe Area reported near Food Court,
+6DB43E08,2026-11-12 14:06:00,Lift / Elevator Fault,Facility,Parking Lot,12.932144912498208,77.60523820152295,Low,Reported,Lift / Elevator Fault reported near Parking Lot,
+D4D85DDB,2026-11-12 18:47:00,Broken Light,Facility,Central Block,12.9352173021472,77.60772138671796,High,Resolved,Broken Light reported near Central Block,2026-11-12 23:40:19.772658638
+F0FBE265,2026-11-12 19:29:00,Unsafe Area,Safety,Back Gate Path,12.937190216827778,77.6079704022892,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-11-13 04:46:36.496303426
+E861F2CD,2026-11-12 20:16:00,Harassment,Safety,Main Gate,12.933107393068946,77.60658352793838,High,Reported,Harassment reported near Main Gate,
+132FC4F5,2026-11-12 20:31:00,Unsafe Area,Safety,Parking Lot,12.932727458363951,77.60562725388313,Low,Resolved,Unsafe Area reported near Parking Lot,2026-11-12 23:11:31.580983301
+0C3B76EC,2026-11-12 22:51:00,Theft,Safety,Block 3,12.933650432199176,77.6076505806345,High,Resolved,Theft reported near Block 3,2026-11-13 05:26:23.774860581
+C4BAF77C,2026-11-12 23:14:00,Theft,Safety,Main Block,12.934389205879889,77.6062643197327,High,In Progress,Theft reported near Main Block,
+C15B86ED,2026-11-13 06:18:00,Broken Furniture,Facility,Main Block,12.934485707399372,77.60652906641202,High,Resolved,Broken Furniture reported near Main Block,2026-11-13 09:38:18.097002412
+93BD9CB3,2026-11-13 13:41:00,Accident,Safety,Sports Ground,12.936618367681366,77.60506302538873,Medium,Resolved,Accident reported near Sports Ground,2026-11-15 09:22:35.306228706
+853FFA1F,2026-11-13 16:48:00,Water Leakage,Facility,Block 3,12.933633976508279,77.60780970004902,Medium,Resolved,Water Leakage reported near Block 3,2026-11-14 04:50:18.390814411
+F11B7FD9,2026-11-13 19:13:00,Theft,Safety,Food Court,12.934037691381503,77.6052489138109,Low,Resolved,Theft reported near Food Court,2026-11-15 08:52:54.975947035
+6E2070F6,2026-11-13 19:20:00,Broken Light,Facility,Sports Ground,12.936458674272183,77.60506796250243,Low,Resolved,Broken Light reported near Sports Ground,2026-11-14 09:18:57.170445168
+BC3C24E2,2026-11-13 20:28:00,Broken Light,Facility,Block 2,12.935756889027713,77.6057694243044,Medium,Resolved,Broken Light reported near Block 2,2026-11-14 01:47:32.641295797
+8CB26530,2026-11-13 22:53:00,Broken Light,Facility,Parking Lot,12.932709747373627,77.60523303441106,Low,Resolved,Broken Light reported near Parking Lot,2026-11-14 07:54:21.251213441
+275EA7FA,2026-11-14 09:01:00,Broken Furniture,Facility,Block 2,12.935774522828678,77.60567443821708,Low,Resolved,Broken Furniture reported near Block 2,2026-11-14 18:48:02.820393479
+B5FD53F4,2026-11-14 10:19:00,Lift / Elevator Fault,Facility,Main Gate,12.933156844250561,77.60616829847034,Low,Resolved,Lift / Elevator Fault reported near Main Gate,2026-11-15 11:20:38.991448742
+8EE0C053,2026-11-14 10:54:00,Lift / Elevator Fault,Facility,Parking Lot,12.932866245957964,77.60547272716865,Low,Resolved,Lift / Elevator Fault reported near Parking Lot,2026-11-14 16:57:58.448306467
+7C9401DA,2026-11-14 12:33:00,Water Leakage,Facility,Central Block,12.935082112731694,77.60742490800506,High,Resolved,Water Leakage reported near Central Block,2026-11-14 16:48:48.872520599
+1B0B62ED,2026-11-14 13:41:00,Unsafe Area,Safety,Block 3,12.933959106624075,77.60762321194309,High,Resolved,Unsafe Area reported near Block 3,2026-11-14 19:22:22.845326870
+08AF2110,2026-11-14 18:25:00,Theft,Safety,Auditorium,12.93656376009794,77.60696678719303,Medium,Resolved,Theft reported near Auditorium,2026-11-15 10:26:27.987128241
+208C2222,2026-11-14 20:14:00,Broken Light,Facility,Sports Ground,12.936532120450718,77.60494316229331,High,Resolved,Broken Light reported near Sports Ground,2026-11-15 05:15:35.845786712
+91893728,2026-11-14 20:36:00,Broken Light,Facility,Parking Lot,12.932481549417469,77.6051201722551,Medium,Resolved,Broken Light reported near Parking Lot,2026-11-15 12:47:34.271009247
+55C572BB,2026-11-14 20:53:00,Broken Light,Facility,Block 2,12.935897575712868,77.60552269714042,Low,Resolved,Broken Light reported near Block 2,2026-11-15 22:43:29.160504057
+2C5365EE,2026-11-14 21:06:00,Broken Light,Facility,Block 3,12.933899298485306,77.60756958247269,Low,Resolved,Broken Light reported near Block 3,2026-11-15 13:47:04.172059863
+B0AA300D,2026-11-14 22:46:00,Theft,Safety,Hostel Road,12.933460532746883,77.60814980800089,Low,Resolved,Theft reported near Hostel Road,2026-11-17 16:49:13.849024820
+D4C3ABBF,2026-11-15 12:02:00,Water Leakage,Facility,Back Gate Path,12.937241003882116,77.60794914836627,Medium,Resolved,Water Leakage reported near Back Gate Path,2026-11-15 17:58:43.710555402
+6B6DE6E9,2026-11-15 12:22:00,Water Leakage,Facility,Hostel Road,12.933455393335986,77.60796708923687,Low,Resolved,Water Leakage reported near Hostel Road,2026-11-15 21:25:15.707081092
+DC66CADD,2026-11-15 13:34:00,Water Leakage,Facility,Parking Lot,12.932431875606413,77.60524622586294,Medium,Resolved,Water Leakage reported near Parking Lot,2026-11-16 14:50:23.602071601
+E03B2DD1,2026-11-15 19:33:00,Theft,Safety,Parking Lot,12.932520155379864,77.60550990299971,Medium,Resolved,Theft reported near Parking Lot,2026-11-16 01:08:07.378660857
+40BCD893,2026-11-15 20:00:00,Broken Light,Facility,Food Court,12.933954378114445,77.60571578742407,Medium,Resolved,Broken Light reported near Food Court,2026-11-16 01:13:24.812955235
+B8DDFA03,2026-11-15 20:12:00,Theft,Safety,Sports Ground,12.93652534311266,77.60469766060744,Critical,Resolved,Theft reported near Sports Ground,2026-11-16 01:45:20.007468242
+1EB29017,2026-11-16 08:04:00,Broken Furniture,Facility,Block 2,12.935859869327341,77.60553672835911,Medium,Resolved,Broken Furniture reported near Block 2,2026-11-16 21:18:33.309393586
+DC692F0D,2026-11-16 14:55:00,Broken Light,Facility,Parking Lot,12.932594126906434,77.60558967761116,Medium,Resolved,Broken Light reported near Parking Lot,2026-11-17 04:41:21.437106260
+AF5C1CF5,2026-11-16 15:45:00,Broken Furniture,Facility,Auditorium,12.936204112129285,77.6070729791345,High,Resolved,Broken Furniture reported near Auditorium,2026-11-17 06:56:19.941434176
+D7E05DBE,2026-11-16 17:51:00,Theft,Safety,Main Gate,12.93302177959113,77.6065183790613,High,Resolved,Theft reported near Main Gate,2026-11-17 01:59:17.651845534
+1BDC4DFB,2026-11-16 19:20:00,Broken Light,Facility,Parking Lot,12.932418037357415,77.60505082468931,Medium,Resolved,Broken Light reported near Parking Lot,2026-11-17 07:41:44.940269550
+D6564292,2026-11-16 19:30:00,Theft,Safety,Parking Lot,12.932356038859172,77.60536310082063,Medium,Resolved,Theft reported near Parking Lot,2026-11-18 02:14:48.117745979
+8DE5BDF3,2026-11-16 22:45:00,Harassment,Safety,Auditorium,12.936313697852146,77.60690684337447,Medium,Resolved,Harassment reported near Auditorium,2026-11-17 14:23:21.430328856
+09230094,2026-11-16 23:42:00,Harassment,Safety,Block 2,12.935932474077106,77.60570643746134,Critical,Resolved,Harassment reported near Block 2,2026-11-17 04:18:50.972139801
+332C69A3,2026-11-16 23:42:00,Broken Light,Facility,Hostel Road,12.9332754823689,77.607941602525,Medium,Resolved,Broken Light reported near Hostel Road,2026-11-17 09:08:21.341844326
+86D793DA,2026-11-17 09:26:00,Water Leakage,Facility,Sports Ground,12.936612159100497,77.60483768726841,Low,Resolved,Water Leakage reported near Sports Ground,2026-11-19 09:27:59.704909397
+923397B1,2026-11-17 12:00:00,Broken Light,Facility,Hostel Road,12.93315660348522,77.6082196604116,Low,Resolved,Broken Light reported near Hostel Road,2026-11-18 16:54:17.112899845
+AC606F52,2026-11-17 12:44:00,Water Leakage,Facility,Auditorium,12.936341571030336,77.60708814686787,Medium,Resolved,Water Leakage reported near Auditorium,2026-11-17 23:25:41.932638874
+EA5ABDC4,2026-11-17 22:15:00,Broken Light,Facility,Food Court,12.933763832951628,77.60575852671413,Low,Reported,Broken Light reported near Food Court,
+010AEC2F,2026-11-17 22:53:00,Theft,Safety,Parking Lot,12.932810504778558,77.60548174086875,Medium,Resolved,Theft reported near Parking Lot,2026-11-18 03:06:14.137670377
+8BB5327B,2026-11-18 09:40:00,Accident,Safety,Main Gate,12.933020878201852,77.60636193504757,Critical,Resolved,Accident reported near Main Gate,2026-11-19 15:33:58.790216740
+B2E17E07,2026-11-18 10:24:00,Water Leakage,Facility,Parking Lot,12.932444441819346,77.60489409729884,Low,Resolved,Water Leakage reported near Parking Lot,2026-11-18 22:30:52.945793612
+8E468816,2026-11-18 12:20:00,Accident,Safety,Sports Ground,12.936662780351751,77.60502710048151,High,Resolved,Accident reported near Sports Ground,2026-11-21 07:17:21.651703857
+E0387F72,2026-11-18 14:20:00,Broken Furniture,Facility,Auditorium,12.935933076119335,77.60679676554668,Medium,Resolved,Broken Furniture reported near Auditorium,2026-11-19 00:08:47.422658902
+B06548D1,2026-11-18 14:30:00,Unsafe Area,Safety,Back Gate Path,12.937021483724624,77.60778453532906,High,Resolved,Unsafe Area reported near Back Gate Path,2026-11-18 17:42:44.413381279
+EA703BAF,2026-11-18 15:08:00,Lift / Elevator Fault,Facility,Block 3,12.933745090555373,77.60750058946607,Medium,Resolved,Lift / Elevator Fault reported near Block 3,2026-11-19 01:35:20.717016761
+E711CFFB,2026-11-18 15:16:00,Broken Furniture,Facility,Main Block,12.93495234013868,77.60627133188497,Low,Resolved,Broken Furniture reported near Main Block,2026-11-19 06:28:31.359914099
+9814C89D,2026-11-18 18:41:00,Theft,Safety,Back Gate Path,12.936904751746114,77.60801943713217,Low,Resolved,Theft reported near Back Gate Path,2026-11-18 22:40:22.656879480
+21E999CF,2026-11-18 19:17:00,Broken Light,Facility,Hostel Road,12.933103311606928,77.60801180300065,Low,Resolved,Broken Light reported near Hostel Road,2026-11-24 17:11:40.316539027
+71A400A6,2026-11-18 19:52:00,Broken Light,Facility,Back Gate Path,12.936861195817041,77.60769900620782,Low,Resolved,Broken Light reported near Back Gate Path,2026-11-19 07:41:30.250419434
+34188453,2026-11-18 20:05:00,Theft,Safety,Main Gate,12.932602565934726,77.60647736247618,High,Resolved,Theft reported near Main Gate,2026-11-20 13:13:45.228841748
+C6A4B649,2026-11-18 23:13:00,Unsafe Area,Safety,Back Gate Path,12.937324227224368,77.6079875035727,Low,Resolved,Unsafe Area reported near Back Gate Path,2026-11-19 09:12:28.245321560
+39AA9183,2026-11-19 13:30:00,Medical Emergency,Safety,Main Gate,12.933040798723223,77.60622636860232,High,Resolved,Medical Emergency reported near Main Gate,2026-11-19 17:36:15.302884390
+A4239118,2026-11-19 13:53:00,Broken Furniture,Facility,Auditorium,12.936179125847106,77.60682472908067,Low,In Progress,Broken Furniture reported near Auditorium,
+361F1D7D,2026-11-19 14:36:00,Theft,Safety,Main Block,12.934529723479525,77.60640963110431,Medium,In Progress,Theft reported near Main Block,
+4BC89070,2026-11-19 15:54:00,Accident,Safety,Main Gate,12.932841137527006,77.606873254473,High,Resolved,Accident reported near Main Gate,2026-11-20 12:03:22.493312013
+26564354,2026-11-19 17:16:00,Medical Emergency,Safety,Main Gate,12.933318450613777,77.60622731279511,High,Resolved,Medical Emergency reported near Main Gate,2026-11-19 20:25:36.969167758
+C299E4ED,2026-11-19 19:07:00,Theft,Safety,Parking Lot,12.932648147589195,77.60533973239598,Low,Resolved,Theft reported near Parking Lot,2026-11-20 03:11:00.354574792
+B965F872,2026-11-19 19:52:00,Unsafe Area,Safety,Back Gate Path,12.937153835065443,77.60802712231083,Low,Reported,Unsafe Area reported near Back Gate Path,
+9B1D6028,2026-11-19 21:16:00,Broken Light,Facility,Hostel Road,12.933191554338482,77.60798451767685,Low,Resolved,Broken Light reported near Hostel Road,2026-11-20 14:40:55.685010286
+1D6DB385,2026-11-20 07:09:00,Accident,Safety,Library,12.935143746743915,77.60515100773266,Low,Resolved,Accident reported near Library,2026-11-21 02:39:46.256028541
+24FAA105,2026-11-20 14:38:00,Lift / Elevator Fault,Facility,Block 3,12.9338862632262,77.60757928947679,Low,Resolved,Lift / Elevator Fault reported near Block 3,2026-11-21 17:30:11.649518111
+135A25C0,2026-11-20 15:23:00,Lift / Elevator Fault,Facility,Library,12.935192488176185,77.6052729260131,Low,Resolved,Lift / Elevator Fault reported near Library,2026-11-20 21:40:29.133437975
+800B39E5,2026-11-20 17:37:00,Broken Light,Facility,Hostel Road,12.93304746645293,77.60832173148178,Medium,Resolved,Broken Light reported near Hostel Road,2026-11-20 22:04:10.158234630
+9041299C,2026-11-20 20:27:00,Broken Light,Facility,Back Gate Path,12.937105781507663,77.60787210313684,Medium,Resolved,Broken Light reported near Back Gate Path,2026-11-21 06:50:26.172872647
+3E6706DF,2026-11-20 20:48:00,Broken Light,Facility,Parking Lot,12.93261935899018,77.60538021361718,High,Resolved,Broken Light reported near Parking Lot,2026-11-21 00:53:16.079577757
+F475E75B,2026-11-20 20:49:00,Harassment,Safety,Sports Ground,12.936455552441597,77.60479356149118,Critical,Resolved,Harassment reported near Sports Ground,2026-11-21 06:30:51.940686415
+FCB55557,2026-11-20 22:09:00,Broken Light,Facility,Sports Ground,12.936693255225851,77.60484667763974,Low,Resolved,Broken Light reported near Sports Ground,2026-11-21 13:06:55.353795549
+18D81948,2026-11-21 10:09:00,Broken Furniture,Facility,Parking Lot,12.932597474648576,77.60503902451205,Low,Reported,Broken Furniture reported near Parking Lot,
+79307F15,2026-11-21 14:39:00,Unsafe Area,Safety,Hostel Road,12.933172328105348,77.60805022329833,Low,Resolved,Unsafe Area reported near Hostel Road,2026-11-23 00:45:58.294815968
+DC388F1B,2026-11-21 19:42:00,Theft,Safety,Main Block,12.93459910622773,77.60628521886711,High,Resolved,Theft reported near Main Block,2026-11-22 01:05:19.039976672
+AE63DB75,2026-11-21 21:04:00,Theft,Safety,Parking Lot,12.932437018449308,77.60549464436248,Medium,Resolved,Theft reported near Parking Lot,2026-11-22 02:40:48.071997350
+08384A67,2026-11-21 23:55:00,Unsafe Area,Safety,Hostel Road,12.933252378854876,77.60815034674717,High,Resolved,Unsafe Area reported near Hostel Road,2026-11-22 07:25:28.919273914
+77C3C90F,2026-11-22 05:47:00,Accident,Safety,Auditorium,12.936206936257479,77.60674510719069,High,Resolved,Accident reported near Auditorium,2026-11-23 20:55:54.934906478
+7DFD7CAD,2026-11-22 06:40:00,Accident,Safety,Sports Ground,12.936653390779197,77.60512451740813,Low,Resolved,Accident reported near Sports Ground,2026-11-27 10:37:48.304140256
+17ABC1D0,2026-11-22 07:00:00,Broken Furniture,Facility,Hostel Road,12.932844906224979,77.6079193192789,Medium,Resolved,Broken Furniture reported near Hostel Road,2026-11-22 11:16:46.427568075
+27FB80AA,2026-11-22 15:24:00,Water Leakage,Facility,Hostel Road,12.932946474767444,77.60818476098096,Medium,Resolved,Water Leakage reported near Hostel Road,2026-11-22 20:54:42.886383328
+828165D1,2026-11-22 18:17:00,Harassment,Safety,Sports Ground,12.936747851926945,77.60481130161693,Medium,Resolved,Harassment reported near Sports Ground,2026-11-22 21:56:10.405049923
+15195FBF,2026-11-23 10:34:00,Broken Furniture,Facility,Back Gate Path,12.9372913412712,77.6080011227583,Medium,Resolved,Broken Furniture reported near Back Gate Path,2026-11-24 05:02:20.603478490
+27259DFD,2026-11-23 13:18:00,Accident,Safety,Sports Ground,12.936682415918431,77.60498855499812,Low,Resolved,Accident reported near Sports Ground,2026-11-26 09:18:52.676142114
+E06CEB74,2026-11-23 20:03:00,Unsafe Area,Safety,Parking Lot,12.93272010456095,77.6055589340665,Low,Resolved,Unsafe Area reported near Parking Lot,2026-11-24 21:16:48.311030453
+9FBA340A,2026-11-23 20:16:00,Unsafe Area,Safety,Hostel Road,12.932934148724321,77.60777017270838,Medium,Resolved,Unsafe Area reported near Hostel Road,2026-11-24 13:45:24.694726066
+2F2EC29F,2026-11-24 12:23:00,Water Leakage,Facility,Parking Lot,12.93289135885578,77.60553343644219,High,Resolved,Water Leakage reported near Parking Lot,2026-11-24 19:16:19.502094919
+8CD3C200,2026-11-24 12:29:00,Water Leakage,Facility,Central Block,12.935005367874718,77.60712181004997,High,Resolved,Water Leakage reported near Central Block,2026-11-24 21:28:20.148232261
+85EFAA47,2026-11-24 18:11:00,Broken Light,Facility,Parking Lot,12.932840395733953,77.60520872115319,Medium,Resolved,Broken Light reported near Parking Lot,2026-11-24 23:47:29.270318527
+824A70F3,2026-11-25 12:17:00,Accident,Safety,Block 3,12.933812232639328,77.60770081654988,High,Resolved,Accident reported near Block 3,2026-11-26 11:59:54.988080135
+6374FE7C,2026-11-25 15:48:00,Water Leakage,Facility,Auditorium,12.936655815049898,77.60707202220067,Medium,Resolved,Water Leakage reported near Auditorium,2026-11-25 21:41:38.846154369
+426BABF0,2026-11-26 10:39:00,Accident,Safety,Sports Ground,12.936443845452152,77.60486967064644,Medium,Reported,Accident reported near Sports Ground,
+D2C07391,2026-11-26 10:44:00,Broken Furniture,Facility,Block 2,12.935965289651369,77.60574857077323,Low,Reported,Broken Furniture reported near Block 2,
+8A4C91B3,2026-11-26 10:56:00,Broken Furniture,Facility,Parking Lot,12.932266331639429,77.60530792723209,Medium,Resolved,Broken Furniture reported near Parking Lot,2026-11-27 02:27:36.559294389
+29C677D4,2026-11-26 17:18:00,Medical Emergency,Safety,Food Court,12.933743731197477,77.60518815285643,Medium,Resolved,Medical Emergency reported near Food Court,2026-11-27 13:43:40.910294833
+A3623ED8,2026-11-26 19:01:00,Harassment,Safety,Back Gate Path,12.936921147161994,77.60785406913702,Critical,Resolved,Harassment reported near Back Gate Path,2026-11-27 08:42:12.739104669
+3F8F8754,2026-11-26 19:29:00,Broken Light,Facility,Main Gate,12.932745716863867,77.60675760640538,Low,Resolved,Broken Light reported near Main Gate,2026-11-27 14:36:36.294583637
+C8AD8E41,2026-11-27 09:51:00,Broken Furniture,Facility,Central Block,12.935504141108524,77.60730581060416,Medium,In Progress,Broken Furniture reported near Central Block,
+0A320C27,2026-11-27 14:56:00,Accident,Safety,Block 2,12.93574435270941,77.60572228418869,Low,In Progress,Accident reported near Block 2,
+D2DD97D7,2026-11-27 15:46:00,Broken Furniture,Facility,Main Block,12.934610097717215,77.60645565927283,Medium,Resolved,Broken Furniture reported near Main Block,2026-11-28 08:25:29.491393596
+2ABA18A9,2026-11-27 17:01:00,Broken Furniture,Facility,Food Court,12.934038523780956,77.60529573876808,Low,Resolved,Broken Furniture reported near Food Court,2026-11-28 06:26:48.205415818
+9FEF00E2,2026-11-27 20:06:00,Unsafe Area,Safety,Back Gate Path,12.936791814008444,77.60783508302669,High,Resolved,Unsafe Area reported near Back Gate Path,2026-11-27 23:39:57.214066436
+6DB776D4,2026-11-27 23:27:00,Broken Light,Facility,Back Gate Path,12.936962549769994,77.60780258502854,High,Resolved,Broken Light reported near Back Gate Path,2026-11-28 03:35:09.205479092
+79005AEC,2026-11-28 12:27:00,Medical Emergency,Safety,Parking Lot,12.93256362226193,77.60522273265406,Medium,Resolved,Medical Emergency reported near Parking Lot,2026-11-29 02:08:38.829600261
+72440A92,2026-11-28 14:44:00,Broken Furniture,Facility,Block 3,12.933401518380483,77.60796133560446,High,In Progress,Broken Furniture reported near Block 3,
+5E16CAF7,2026-11-28 16:49:00,Water Leakage,Facility,Block 3,12.933646208806731,77.60785922530587,Low,Reported,Water Leakage reported near Block 3,
+084891D0,2026-11-28 19:33:00,Theft,Safety,Auditorium,12.936113446116883,77.607255059759,Medium,Resolved,Theft reported near Auditorium,2026-11-29 12:31:45.908216670
+74B0E528,2026-11-28 20:03:00,Unsafe Area,Safety,Back Gate Path,12.93682225126389,77.60761248052293,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-11-29 09:08:25.042506626
+17430646,2026-11-28 22:23:00,Unsafe Area,Safety,Back Gate Path,12.937338834445297,77.60777851328395,Medium,Resolved,Unsafe Area reported near Back Gate Path,2026-11-29 04:20:57.259639102
+3CEF0EE7,2026-11-29 08:09:00,Accident,Safety,Block 3,12.933615605194198,77.60790371809895,Critical,In Progress,Accident reported near Block 3,
+A7BEF25C,2026-11-29 14:55:00,Theft,Safety,Food Court,12.93412877879331,77.60583563733755,Low,In Progress,Theft reported near Food Court,
+35CBC568,2026-11-29 14:57:00,Lift / Elevator Fault,Facility,Main Block,12.934849150888097,77.60629057766809,Medium,Reported,Lift / Elevator Fault reported near Main Block,
+A463B472,2026-11-29 16:27:00,Medical Emergency,Safety,Food Court,12.93382746060744,77.60576988444939,Critical,In Progress,Medical Emergency reported near Food Court,
+DEE7756C,2026-11-29 18:59:00,Unsafe Area,Safety,Back Gate Path,12.937073437161313,77.60826128537337,Critical,In Progress,Unsafe Area reported near Back Gate Path,
+01C188B2,2026-11-29 20:57:00,Lift / Elevator Fault,Facility,Hostel Road,12.933360813044398,77.60810568110139,High,Reported,[simulated] Lift / Elevator Fault near Hostel Road,
