@@ -21,6 +21,7 @@ HEAT_VIOLET = [[0, "#1A1A33"], [0.5, "#6a4ce2"], [1, "#c9bff8"]]
 HEAT_WARM = [[0, "#3A2A12"], [0.5, "#e76624"], [1, "#ffd27a"]]
 ORANGE, VIOLET, TEAL, GREEN, RED = "#f47230", "#9887ef", "#00c4a0", "#2fd05a", "#eb6263"
 GROUP_COLORS = {"Safety": BLUE, "Facility": ORANGE}
+CAT = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
 
 st.markdown(f"""
 <style>
@@ -169,7 +170,7 @@ def dashboard():
     kpi(c[3], "Avg resolution", f"{avg:.0f} h" if pd.notna(avg) else "–", f"{within:.0f}% within {sla} h", "⏱️", "rgba(47,208,90,.18)", GREEN)
     gap()
 
-    t1, t2, t3 = st.tabs(["Overview", "Insights", "Performance"])
+    t1, t2, t3, t4 = st.tabs(["Overview", "Insights", "Performance", "Explore"])
 
     with t1:
         gap()
@@ -298,6 +299,108 @@ def dashboard():
                 st.dataframe(fac[["When", "Issue", "Where", "Status"]], hide_index=True, width="stretch", height=213)
                 st.download_button("Download all data (CSV)", df.to_csv(index=False).encode(),
                                    "safechrist_incidents.csv", "text/csv")
+
+    with t4:
+        gap()
+        captions = {
+            "Donut": "Share of incidents by category (top 5, rest grouped as Other)",
+            "Treemap": "Box size is the number of incidents: location, then category",
+            "Sunburst": "Safety or facility, then category, then severity",
+            "Stacked bars": "Severity mix inside each category",
+            "Area": "Daily incidents, safety versus facility",
+            "Box plot": "Spread of resolution times (hours) per category",
+            "Histogram": "How long resolved incidents took",
+            "Polar clock": "Incidents around a 24-hour clock",
+            "Bubble": "X: incidents, Y: average severity (1-4), size: open incidents",
+            "Funnel": "Incidents at each stage of the workflow",
+            "Gauge": "Share of resolved incidents within the target",
+            "Sankey": "Flow from category to severity to current status",
+        }
+        with st.container(border=True):
+            title("Plot gallery", "Pick a chart type to see the same data from a different angle", VIOLET)
+            pick = st.selectbox("Plot", list(captions), key="gallery", label_visibility="collapsed")
+            st.caption(captions[pick])
+            needs_resolved = pick in ("Box plot", "Histogram", "Gauge")
+            if df.empty or (needs_resolved and resolved.empty):
+                st.info("Not enough data for these filters.")
+            elif pick == "Donut":
+                cnt = df["category"].value_counts()
+                top = cnt.head(5)
+                if cnt.iloc[5:].sum():
+                    top["Other"] = cnt.iloc[5:].sum()
+                fig = px.pie(names=top.index, values=top.values, hole=0.58, color_discrete_sequence=CAT)
+                fig.update_traces(textinfo="percent", textfont_color="white", marker=dict(line=dict(color=CARD, width=3)))
+                fig.update_layout(legend=dict(orientation="v", y=0.5, x=1.0))
+                style(fig, 380, legend=True)
+            elif pick == "Treemap":
+                g = df.groupby(["location", "category"]).size().reset_index(name="count")
+                fig = px.treemap(g, path=["location", "category"], values="count", color="count",
+                                 color_continuous_scale=HEAT)
+                fig.update_layout(coloraxis_showscale=False)
+                fig.update_traces(marker=dict(line=dict(color=CARD, width=2)), textfont_color="white")
+                style(fig, 420)
+            elif pick == "Sunburst":
+                fig = px.sunburst(df, path=["group", "category", "severity"], color="group", color_discrete_map=GROUP_COLORS)
+                fig.update_traces(marker=dict(line=dict(color=CARD, width=2)), textfont_color="white")
+                style(fig, 460)
+            elif pick == "Stacked bars":
+                cs = df.groupby(["category", "severity"]).size().reset_index(name="count")
+                fig = px.bar(cs, x="count", y="category", color="severity", orientation="h",
+                             color_discrete_map=SEV_COLORS, category_orders={"severity": SEVERITY_ORDER})
+                style(fig, 380, legend=True, hbar=True)
+            elif pick == "Area":
+                d = df.groupby(["date", "group"]).size().reset_index(name="count")
+                fig = px.area(d, x="date", y="count", color="group", color_discrete_map=GROUP_COLORS)
+                style(fig, 340, legend=True)
+            elif pick == "Box plot":
+                fig = px.box(resolved, x="resolution_hrs", y="category", color="group", color_discrete_map=GROUP_COLORS)
+                style(fig, 400, legend=True, hbar=True)
+            elif pick == "Histogram":
+                fig = px.histogram(resolved, x="resolution_hrs", nbins=30, color_discrete_sequence=[BLUE])
+                fig.add_vline(x=sla, line_dash="dot", line_color=ORANGE, annotation_text=f"{sla} h target")
+                style(fig, 340)
+            elif pick == "Polar clock":
+                hr = df.groupby("hour").size().reindex(range(24), fill_value=0)
+                fig = px.bar_polar(r=hr.values, theta=[f"{h:02d}:00" for h in hr.index], color_discrete_sequence=[VIOLET])
+                fig.update_layout(polar=dict(bgcolor="rgba(0,0,0,0)",
+                                             radialaxis=dict(gridcolor=GRID, color=MUTED),
+                                             angularaxis=dict(gridcolor=GRID, color=MUTED, direction="clockwise", rotation=90)))
+                style(fig, 420)
+            elif pick == "Bubble":
+                b = df.groupby("location").agg(incidents=("id", "count"), severity=("sev_score", "mean")).reset_index()
+                b["open"] = b["location"].map(active["location"].value_counts()).fillna(0) + 1
+                fig = px.scatter(b, x="incidents", y="severity", size="open", text="location", size_max=42,
+                                 color_discrete_sequence=[TEAL])
+                fig.update_traces(textposition="top center", marker=dict(opacity=.8, line=dict(color=CARD, width=2)))
+                style(fig, 420)
+            elif pick == "Funnel":
+                counts = [int((df["status"] == st_).sum()) for st_ in STATUS_ORDER]
+                fig = go.Figure(go.Funnel(y=STATUS_ORDER, x=counts, marker=dict(color=[BLUE, ORANGE, GREEN]),
+                                          textfont=dict(color="white")))
+                style(fig, 320)
+            elif pick == "Gauge":
+                fig = go.Figure(go.Indicator(mode="gauge+number", value=within, number=dict(suffix="%", font=dict(color=INK)),
+                                             gauge=dict(axis=dict(range=[0, 100], tickcolor=MUTED), bar=dict(color=GREEN),
+                                                        bgcolor=TRACK, borderwidth=0,
+                                                        steps=[dict(range=[0, 60], color="#3A2326"),
+                                                               dict(range=[60, 85], color="#3A3320"),
+                                                               dict(range=[85, 100], color="#1F3A2A")])))
+                style(fig, 320)
+            elif pick == "Sankey":
+                cats = list(df["category"].unique())
+                nodes = cats + SEVERITY_ORDER + STATUS_ORDER
+                idx = {n: i for i, n in enumerate(nodes)}
+                l1 = df.groupby(["category", "severity"]).size().reset_index(name="n")
+                l2 = df.groupby(["severity", "status"]).size().reset_index(name="n")
+                src = [idx[x] for x in l1["category"]] + [idx[x] for x in l2["severity"]]
+                dst = [idx[x] for x in l1["severity"]] + [idx[x] for x in l2["status"]]
+                val = list(l1["n"]) + list(l2["n"])
+                colors = [CAT[i % len(CAT)] for i in range(len(cats))] + [SEV_COLORS[x] for x in SEVERITY_ORDER] + [BLUE, ORANGE, GREEN]
+                fig = go.Figure(go.Sankey(node=dict(label=nodes, color=colors, pad=14, thickness=14, line=dict(width=0)),
+                                          link=dict(source=src, target=dst, value=val, color="rgba(147,161,181,.22)")))
+                fig.update_layout(font=dict(color=INK, size=12))
+                style(fig, 460)
+
 
 
 def report_form():
